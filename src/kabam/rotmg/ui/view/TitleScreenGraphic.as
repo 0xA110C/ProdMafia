@@ -1,0 +1,1 @@
+package kabam.rotmg.ui.view {import mx.core.BitmapAsset;[Embed(source="TitleScreenGraphic.png")]public class TitleScreenGraphic extends BitmapAsset {    public function TitleScreenGraphic() {        super();    }}}
